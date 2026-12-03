@@ -16,9 +16,19 @@ i1.style.fontSize = "50px"
 i1.style.backgroundColor = "pink"
 
 
+
+
 let b1 = document.getElementById("box");
 
 box.style.height = "200px"
 box.style.width = "200px"
 box.style.backgroundColor = "red"
 box.style.borderRadius = "50%"
+
+
+
+let w1 = document.querySelector('#wel');
+console.log(w1);
+
+w1.style.color = "red"
+w1.style.fontSize = "200px"
